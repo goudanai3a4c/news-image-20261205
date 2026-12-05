@@ -12,14 +12,14 @@
     font-family: Georgia, 'Times New Roman', serif;
     -webkit-font-smoothing: antialiased;
   }
-  .page { width: 1024px; height: 1024px; padding: 26px 38px 20px; overflow: hidden; }
+  .page { width: 1024px; height: 1024px; padding: 20px 38px 14px; overflow: hidden; }
 
   /* ---- top line ---- */
   .topline {
     display: flex; justify-content: space-between; align-items: baseline;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px; letter-spacing: 2.5px; font-weight: bold;
-    border-bottom: 2px solid #141414; padding-bottom: 7px;
+    border-bottom: 2px solid #141414; padding-bottom: 5px;
   }
   .topline .mid { letter-spacing: 3.5px; }
 
@@ -27,8 +27,8 @@
   .masthead {
     text-align: center;
     font-weight: 900;
-    font-size: 88px; line-height: 1.02; letter-spacing: -1px;
-    padding: 14px 0 9px;
+    font-size: 78px; line-height: 1.02; letter-spacing: -1px;
+    padding: 10px 0 6px;
     border-bottom: 5px solid #141414;
   }
   .masthead .amp { font-style: italic; font-weight: 700; }
@@ -37,27 +37,27 @@
   .dateband {
     background: #141414; color: #f5f0e4;
     display: flex; justify-content: space-between; align-items: center;
-    padding: 11px 18px; margin-top: 10px;
+    padding: 9px 18px; margin-top: 8px;
   }
-  .dateband .date { font-size: 36px; font-weight: 900; letter-spacing: 0.5px; }
+  .dateband .date { font-size: 33px; font-weight: 900; letter-spacing: 0.5px; }
   .dateband .tag {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px; font-weight: bold; letter-spacing: 3px;
   }
 
   /* ---- lead story ---- */
-  .lead { padding: 15px 0 12px; border-bottom: 1px solid #141414; }
+  .lead { padding: 11px 0 9px; border-bottom: 1px solid #141414; }
   .kicker {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px; font-weight: bold; letter-spacing: 3px; color: #a31616;
   }
   .lead h1 {
-    font-size: 78px; line-height: 0.98; font-weight: 900; letter-spacing: -1px;
-    margin: 7px 0 9px;
+    font-size: 58px; line-height: 0.98; font-weight: 900; letter-spacing: -1px;
+    margin: 6px 0 8px;
   }
-  .deck { font-size: 20px; line-height: 1.35; font-style: italic; max-width: 920px; }
+  .deck { font-size: 19px; line-height: 1.32; font-style: italic; max-width: 920px; }
   .facts {
-    display: flex; gap: 0; margin-top: 11px;
+    display: flex; gap: 0; margin-top: 9px;
     font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; font-weight: bold;
     letter-spacing: 1px;
   }
@@ -67,7 +67,7 @@
   .src {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px; letter-spacing: 1px; color: #555;
-    margin-top: 8px;
+    margin-top: 6px;
   }
 
   /* ---- four-story grid ---- */
@@ -75,33 +75,33 @@
     display: grid; grid-template-columns: 1fr 1fr;
     border-bottom: 1px solid #141414;
   }
-  .cell { padding: 14px 16px 13px 0; }
+  .cell { padding: 10px 16px 9px 0; }
   .cell:nth-child(odd) { border-right: 1px solid #141414; padding-right: 16px; }
   .cell:nth-child(even) { padding-left: 16px; }
   .cell:nth-child(1), .cell:nth-child(2) { border-bottom: 1px solid #141414; }
   .cell .kicker { font-size: 11.5px; }
-  .cell h2 { font-size: 30px; line-height: 1.08; font-weight: 900; margin: 6px 0 7px; }
-  .cell p { font-size: 15.5px; line-height: 1.42; }
+  .cell h2 { font-size: 27px; line-height: 1.08; font-weight: 900; margin: 4px 0 5px; }
+  .cell p { font-size: 15px; line-height: 1.4; }
   .cell .src { margin-top: 6px; }
 
   /* ---- wire ticker ---- */
-  .wire { padding: 12px 0 11px; border-bottom: 3px solid #141414; }
+  .wire { padding: 8px 0; border-bottom: 3px solid #141414; }
   .wire h3 {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 12px; font-weight: bold; letter-spacing: 4px; color: #a31616;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
   }
-  .wiregrid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 26px; }
+  .wiregrid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 26px; }
   .wireitem {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 13.5px; line-height: 1.42;
+    font-size: 12.5px; line-height: 1.34;
   }
   .wireitem b { letter-spacing: 0.5px; }
   .wireitem i { color: #555; }
 
   /* ---- footer ---- */
   .foot {
-    padding-top: 9px; text-align: center;
+    padding-top: 7px; text-align: center;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 10.5px; letter-spacing: 1px; color: #444;
     white-space: nowrap;
@@ -127,67 +127,76 @@
 
   <div class="lead">
     <div class="kicker">THE GULF &middot; U.S.&ndash;IRAN CONFLICT</div>
-    <h1>F-16 DOWN IN THE GULF</h1>
-    <p class="deck">An American fighter goes down near the Strait of Hormuz &mdash; its pilot
-    pulled from the sea by a U.S. drone boat. Washington is still working out
-    what brought the jet down.</p>
+    <h1>TEHRAN: F-16 DOWNED BY OWN SIDE</h1>
+    <p class="deck">Iran&rsquo;s military says the American fighter that went down near the
+    Strait of Hormuz was mistakenly shot down by another U.S. jet. Washington
+    has not confirmed the claim; the pilot was rescued alive.</p>
     <div class="facts">
       <span><b>PILOT</b>&nbsp; RESCUED ALIVE</span>
       <span><b>JET</b>&nbsp; F-16</span>
-      <span><b>CAUSE</b>&nbsp; UNKNOWN</span>
+      <span><b>CLAIM</b>&nbsp; FRIENDLY FIRE</span>
       <span><b>WHERE</b>&nbsp; STRAIT OF HORMUZ</span>
     </div>
-    <div class="src">WALL STREET JOURNAL, VIA REUTERS &mdash; 4 DECEMBER 2026</div>
+    <div class="src">IRAN&rsquo;S MILITARY, VIA ONETURN &mdash; 5 DECEMBER 2026</div>
   </div>
 
   <div class="grid">
     <div class="cell">
-      <div class="kicker">INDONESIA</div>
-      <h2>62 Dead as Papua Unrest Spreads</h2>
-      <p>Police say 62 people were killed and 69 injured in riots after independence
-      rallies; 11,111 displaced, 39 of the dead in Wamena.</p>
-      <div class="src">ASSOCIATED PRESS &mdash; 4 DECEMBER 2026</div>
+      <div class="kicker">SAUDI ARABIA</div>
+      <h2>Riyadh Vows Military Response Against Houthis</h2>
+      <p>Saudi Arabia announces a military response against the Houthis,
+      citing the protection of civilians.</p>
+      <div class="src">OPEN CHRONICLE &mdash; 5 DECEMBER 2026</div>
     </div>
     <div class="cell">
-      <div class="kicker">WASHINGTON</div>
-      <h2>Bolton Jailed for Six Months</h2>
-      <p>Former Trump national security adviser John Bolton is sentenced to six months
-      in prison for mishandling classified material.</p>
-      <div class="src">BBC &mdash; 5 DECEMBER 2026</div>
+      <div class="kicker">STRAIT OF HORMUZ</div>
+      <h2>Two Tankers Ablaze Off UAE Coast</h2>
+      <p>A tanker was attacked near Fujairah and two tankers caught fire off
+      the UAE coast after attacks near the Strait of Hormuz.</p>
+      <div class="src">ONETURN / HORIZON &mdash; 5 DECEMBER 2026</div>
     </div>
     <div class="cell">
-      <div class="kicker">MARKETS</div>
-      <h2>Bitcoin Slips Below $50,000</h2>
-      <p>The token falls under $50,000 as mounting encryption-security concerns
-      rattle the market.</p>
-      <div class="src">THE WALL STREET JOURNAL &mdash; 5 DECEMBER 2026</div>
+      <div class="kicker">PAKISTAN</div>
+      <h2>Five Killed, Dozens Held at Reko Diq Mine</h2>
+      <p>Militants attacked the Reko Diq copper-gold mine in Balochistan,
+      killing five people and taking about two dozen hostages.</p>
+      <div class="src">ONETURN / HORIZON &mdash; 5 DECEMBER 2026</div>
     </div>
     <div class="cell">
-      <div class="kicker">LONDON</div>
-      <h2>The King&rsquo;s AI Charter</h2>
-      <p>Charles III and tech chiefs unveil ten &ldquo;Dumfries House&rdquo; principles:
-      AI must be safe and honest &mdash; and humans must stay in charge.</p>
-      <div class="src">REUTERS / ASSOCIATED PRESS &mdash; 4 DECEMBER 2026</div>
+      <div class="kicker">CHINA</div>
+      <h2>26 Dead in Fujian Tunnel Truck Fire</h2>
+      <p>A truck fire in a highway tunnel in Fujian killed 26 people, most of
+      them from smoke inhalation, state media report.</p>
+      <div class="src">ONETURN / HORIZON &mdash; 5 DECEMBER 2026</div>
     </div>
   </div>
 
   <div class="wire">
     <h3>THE WIRE &mdash; FROM AROUND THE WORLD</h3>
     <div class="wiregrid">
-      <div class="wireitem"><b>NEW DELHI &mdash;</b> India&rsquo;s central bank lifts its repo rate
-        by 50bp to 6.00%, a bigger hike than markets expected. <i>(Reuters)</i></div>
-      <div class="wireitem"><b>SAROV, RUSSIA &mdash;</b> Five killed in a blast at the Sarov
-        nuclear-arms centre; officials say no radiation leaked. <i>(AP)</i></div>
-      <div class="wireitem"><b>BEIRUT &mdash;</b> A grenade attack wounds Lebanese soldiers
-        amid Hezbollah protests. <i>(Al Jazeera)</i></div>
-      <div class="wireitem"><b>FORT HOOD, TEXAS &mdash;</b> Army gunman set for firing-squad
-        execution at 1 p.m. CT today after the Supreme Court declines to halt it. <i>(USA Today)</i></div>
+      <div class="wireitem"><b>KYIV &mdash;</b> Russian strikes killed 4 in Kyiv and nearby
+        Kaniv; a Friday-evening attack killed 2 and wounded at least 11. <i>(OneTurn / Horizon)</i></div>
+      <div class="wireitem"><b>GAZA &mdash;</b> Floods hit tent camps as meningitis cases rise;
+        12 displacement camps flooded overnight. <i>(OneTurn)</i></div>
+      <div class="wireitem"><b>MARKETS &mdash;</b> U.S. stocks fell, the S&amp;P 500 down 1.47% as
+        AI worries hit Nvidia and tech. <i>(OneTurn / Horizon)</i></div>
+      <div class="wireitem"><b>GAMBIA &mdash;</b> Voters went to the polls in a presidential
+        election, Barrow seeking a third term. <i>(OneTurn / Horizon)</i></div>
+      <div class="wireitem"><b>SPACE &mdash;</b> China&rsquo;s Tianwen-2 sampled near-Earth asteroid
+        2016 HO3; samples return in 2027. <i>(News Observatory)</i></div>
+      <div class="wireitem"><b>HEALTH &mdash;</b> Generic lenacapavir, a twice-yearly HIV
+        prevention shot, arrives in Zambia at ~$40 a person a year. <i>(News Observatory)</i></div>
+      <div class="wireitem"><b>WASHINGTON &mdash;</b> Mike Waltz named White House Press
+        Secretary from 1 January; Trump renewed advocacy for a $1.5 trillion
+        defence budget. <i>(News Observatory / Open Chronicle)</i></div>
+      <div class="wireitem"><b>CLIMATE &mdash;</b> The COP31 climate summit failed to reach an
+        agreement. <i>(CNA)</i></div>
     </div>
   </div>
 
   <div class="foot">
-    <b>SOURCES:</b> REUTERS &middot; AP &middot; BBC &middot; WSJ &middot; AL JAZEERA &middot; USA TODAY
-    &mdash; ALL STORIES VERIFIED 5 DECEMBER 2026
+    <b>SOURCES:</b> ONETURN &middot; HORIZON &middot; OPEN CHRONICLE &middot; NEWS OBSERVATORY &middot; CNA
+    &mdash; COMPILED SATURDAY EVENING, 5 DECEMBER 2026
   </div>
 
 </div>
