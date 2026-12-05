@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/goudanai3a4c/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/goudanai3a4c/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A one-page newspaper front page summing up the world's news of Saturday 5 December 2026: an F-16 down near the Strait of Hormuz with its pilot rescued by a drone boat, 62 dead in unrest across Indonesia's Papua region, former Trump adviser John Bolton jailed for six months, Bitcoin slipping below $50,000, and King Charles III unveiling ten AI principles with tech leaders. The program copies the rendered 1024×1024 front page to the output as `entry.png`.
+A one-page newspaper front page summing up the world's news of Saturday 5 December 2026 (evening edition): Iran says the F-16 down near the Strait of Hormuz was hit by friendly fire, Saudi Arabia vows a military response against the Houthis, two tankers ablaze off the UAE coast, five killed and about two dozen taken hostage at the Reko Diq mine in Pakistan, and 26 dead in a Fujian highway-tunnel fire. The program copies the rendered 1024×1024 front page to the output as `entry.png`.
 
 ## Run it
 
